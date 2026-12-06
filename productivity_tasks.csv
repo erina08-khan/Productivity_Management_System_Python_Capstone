@@ -1,0 +1,7 @@
+Task ID,Task Name,Description,Category,Priority,Due Date,Status,Completion Date
+1,Complete Python assignment,Finish Python practical work,Academic,High,2026-12-05,Completed,2026-12-05
+2,Prepare for Maths test,Revise important chapters,Academic,High,2026-12-06,Pending,
+3,Complete ML project,Work on machine learning project,Project,Medium,2026-12-08,In Progress,
+4,Read a book,Read for personal development,Personal,Low,2026-12-10,Pending,
+5,Revise SQL,Practice SQL queries,Academic,Medium,2026-12-07,Completed,2026-12-06
+6,Phone my mother,personal,Personal,High,2026-12-06,Pending,
